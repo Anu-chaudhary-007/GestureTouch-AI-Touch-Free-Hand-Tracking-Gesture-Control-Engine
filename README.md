@@ -1,4 +1,18 @@
-An AI-powered computer vision application that enables real-time, touchless human-computer interaction using standard camera feeds. By tracking 3D hand keypoints and modeling spatial joint movements, the engine translates static poses and dynamic visual gestures (such as air-swipes, pinches, grabs, and virtual clicks) into intuitive system inputs. The platform runs smoothly on edge devices and standard webcams without requiring specialized depth cameras, wearables, or physical controllers.
+# Aditya Gupta — Frontend & Application Integration (`aditya_frontend/`)
 
+**Role:** Frontend / Application Integration  
+**Git Branch:** `feature/aditya-frontend`
 
+## Responsibilities
+- Main desktop dashboard & navigation (`app_window.py`, `theme.py`, `window_chooser.py`)
+- Kiosk & application pages (`pages/`: Home, ATM Simulator, Windows Control, Gesture Studio, Calibration, Analytics, Android Control, Settings, Help & About)
+- Reusable UI widgets (`widgets/`)
+- Settings editor UI (`settings_ui.py`)
+- UI branding & icons (`assets/`)
+- Cross-platform test checklists & project documentation (`docs/`)
 
+## Run Settings UI Standalone
+From the project root:
+```powershell
+python aditya_frontend/settings_ui.py
+```
