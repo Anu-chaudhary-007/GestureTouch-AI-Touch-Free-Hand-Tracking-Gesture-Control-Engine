@@ -1,4 +1,4 @@
-"""Webcam demo for touchless hand-gesture control."""
+"""Webcam demo for touchless hand_gesture control."""
 
 import argparse
 import json
