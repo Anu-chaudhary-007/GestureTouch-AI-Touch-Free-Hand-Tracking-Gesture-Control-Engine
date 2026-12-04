@@ -1,8 +1,7 @@
 """
 Settings UI for touchless gesture control.
-
 Launched as a subprocess by main.py so that the tkinter main-loop runs
-in its own process — completely isolated from OpenCV's win32 message pump.
+in its own process — completely isolated from OpenCV's win32 messages pump.
 
 Usage:
     python settings_ui.py [/path/to/config.json]
