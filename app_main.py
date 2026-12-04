@@ -1,6 +1,6 @@
 """
 GestureTouch AI — Backend application launcher and integration wiring.
-Owned by Kunal Gupta (kunal_backend).
+.
 
 Connects all three team modules:
   - anu_vision      (Anu Chaudhary: AI & hand tracking)
