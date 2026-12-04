@@ -1,4 +1,4 @@
-"""Tests for the allowlisted operating-system action adapter."""
+"""Tests for the allowlisted operating-system action adapter and find the error of the os."""
 
 import sys
 import unittest
